@@ -3,7 +3,7 @@ import "@fontsource-variable/space-grotesk";
 import "@fontsource-variable/manrope";
 import "./globals.css";
 import { Toaster } from "sonner";
-import { APP_DESCRIPTION, APP_NAME, APP_TAGLINE, APP_TAGLINE_SHORT } from "@/lib/constants";
+import { APP_DESCRIPTION, APP_NAME, APP_TAGLINE_SHORT } from "@/lib/constants";
 
 export const metadata: Metadata = {
   metadataBase: new URL((process.env.NEXT_PUBLIC_APP_URL ?? "http://localhost:3000").trim().replace(/\/$/, "")),

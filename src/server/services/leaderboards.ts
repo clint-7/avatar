@@ -238,6 +238,123 @@ export async function getUserRankSummary(userId: string): Promise<UserRankSummar
   };
 }
 
+export interface RankNeighbor {
+  userId: string;
+  username: string;
+  displayName: string;
+  avatarUrl: string;
+  verifiedXp: number;
+  /** Verified XP the member needs to draw level with the person directly above them. */
+  gap: number;
+}
+
+/**
+ * The public member immediately above `userId` on the global verified board,
+ * used to show "X XP behind @someone" on the dashboard. Null when the member is
+ * unranked, first, or has no verified XP yet.
+ */
+export async function getRankNeighbor(userId: string): Promise<RankNeighbor | null> {
+  const db = await getDb();
+  const me = await db.get("SELECT verified_xp, is_public, is_suspended FROM profiles WHERE id = ?", [userId]);
+  if (!me || !b(me, "is_public") || b(me, "is_suspended")) return null;
+  const myXp = Number(me.verified_xp ?? 0);
+  if (myXp <= 0) return null;
+  const row = await db.get(
+    `SELECT id, username, display_name, avatar_url, verified_xp FROM profiles p
+     WHERE p.is_public = 1 AND p.is_suspended = 0 AND p.verified_xp > ?
+     ORDER BY p.verified_xp ASC, p.created_at DESC LIMIT 1`,
+    [myXp],
+  );
+  if (!row) return null;
+  const xp = n(row, "verified_xp");
+  return {
+    userId: s(row, "id"),
+    username: s(row, "username"),
+    displayName: s(row, "display_name"),
+    avatarUrl: s(row, "avatar_url"),
+    verifiedXp: xp,
+    gap: Math.max(1, xp - myXp),
+  };
+}
+
+export interface SkillBoardEntry {
+  rank: number;
+  userId: string;
+  username: string;
+  displayName: string;
+  avatarUrl: string;
+  level: number;
+  countryCode: string | null;
+  isDemo: boolean;
+  verifiedXp: number;
+  skillId: string;
+  skillName: string;
+  skillColor: string;
+  skillXp: number;
+  skillsStarted: number;
+}
+
+export interface SkillLeaderboardResult {
+  entries: SkillBoardEntry[];
+  total: number;
+  skills: { id: string; name: string; color: string }[];
+}
+
+/**
+ * Ranks members by verified skill XP — either their single strongest skill
+ * (default) or one specific skill. Only approved-achievement XP reaches
+ * `user_skills`, so this board is verified by construction. Public, active
+ * profiles only.
+ */
+export async function getSkillLeaderboard(options: { skillId?: string | null; limit?: number } = {}): Promise<SkillLeaderboardResult> {
+  const db = await getDb();
+  const skillId = options.skillId ? String(options.skillId) : null;
+  const limit = Math.min(50, Math.max(1, Math.floor(options.limit ?? 10)));
+
+  const inner = `SELECT us.user_id, us.skill_id, us.xp AS skill_xp,
+      (SELECT CAST(COUNT(*) AS INTEGER) FROM user_skills us2 WHERE us2.user_id = us.user_id AND us2.xp > 0) AS skills_started
+    FROM user_skills us
+    WHERE us.xp > 0 AND (? IS NULL OR us.skill_id = ?)`;
+
+  const ranked = `SELECT * FROM (
+      SELECT p.id, p.username, p.display_name, p.avatar_url, p.level, p.country_code, p.is_demo, p.verified_xp,
+             s.id AS skill_id, s.name AS skill_name, s.color AS skill_color,
+             u.skill_xp, u.skills_started,
+             ROW_NUMBER() OVER (PARTITION BY u.user_id ORDER BY u.skill_xp DESC, s.sort_order ASC) AS rn
+      FROM (${inner}) u
+      JOIN profiles p ON p.id = u.user_id
+      JOIN skills s ON s.id = u.skill_id AND s.active = 1
+      WHERE p.is_public = 1 AND p.is_suspended = 0
+    ) r WHERE r.rn = 1`;
+
+  const rows = await db.all(
+    `SELECT * FROM (${ranked}) top ORDER BY top.skill_xp DESC, top.verified_xp DESC, top.level DESC LIMIT ?`,
+    [skillId, skillId, limit],
+  );
+  const countRow = await db.get<{ c: number }>(`SELECT CAST(COUNT(*) AS INTEGER) AS c FROM (${ranked}) c`, [skillId, skillId]);
+  const skillRows = await db.all<{ id: string; name: string; color: string }>(
+    "SELECT id, name, color FROM skills WHERE active = 1 ORDER BY sort_order ASC, name ASC",
+  );
+
+  const entries: SkillBoardEntry[] = rows.map((r, i) => ({
+    rank: i + 1,
+    userId: s(r, "id"),
+    username: s(r, "username"),
+    displayName: s(r, "display_name"),
+    avatarUrl: s(r, "avatar_url"),
+    level: n(r, "level"),
+    countryCode: sn(r, "country_code"),
+    isDemo: b(r, "is_demo"),
+    verifiedXp: n(r, "verified_xp"),
+    skillId: s(r, "skill_id"),
+    skillName: s(r, "skill_name"),
+    skillColor: s(r, "skill_color"),
+    skillXp: n(r, "skill_xp"),
+    skillsStarted: n(r, "skills_started"),
+  }));
+  return { entries, total: Number(countRow?.c ?? 0), skills: skillRows };
+}
+
 /** Distinct countries/regions that currently have ranked members. */
 export async function listLeaderboardCountries(): Promise<{ countryCode: string; members: number }[]> {
   const db = await getDb();

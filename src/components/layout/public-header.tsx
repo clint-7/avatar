@@ -8,9 +8,10 @@ import { Button } from "@/components/ui/button";
 import { Logo } from "@/components/logo";
 
 const LINKS = [
+  { href: "/#how-it-works", label: "How it works" },
+  { href: "/#avatars", label: "Avatars" },
+  { href: "/people", label: "Benchmarks" },
   { href: "/leaderboard", label: "Leaderboard" },
-  { href: "/people", label: "Famous people" },
-  { href: "/discover", label: "Discover" },
   { href: "/search", label: "Search" },
 ];
 
@@ -22,15 +23,16 @@ export function PublicHeader({
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border bg-background/85 backdrop-blur-xl">
+    <header className="sticky top-0 z-40 border-b border-white/8 bg-background/70 backdrop-blur-xl">
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-[linear-gradient(90deg,transparent,rgba(139,92,246,0.5),rgba(56,189,248,0.35),transparent)]" />
       <div className="mx-auto flex h-16 w-full max-w-6xl items-center gap-4 px-4 sm:px-6">
         <Logo href="/" />
-        <nav className="ml-4 hidden items-center gap-1 md:flex" aria-label="Public navigation">
+        <nav className="ml-4 hidden items-center gap-1 lg:flex" aria-label="Public navigation">
           {LINKS.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              className="rounded-lg px-3 py-2 text-sm font-medium text-muted transition-colors hover:bg-elevated hover:text-foreground"
+              className="rounded-lg px-3 py-2 text-sm font-medium text-muted transition-colors hover:bg-white/[0.06] hover:text-foreground"
             >
               {link.label}
             </Link>
@@ -41,7 +43,7 @@ export function PublicHeader({
             <>
               <Link
                 href="/dashboard"
-                className="flex items-center gap-2 rounded-xl px-2 py-1 text-sm font-semibold transition-colors hover:bg-elevated"
+                className="flex items-center gap-2 rounded-xl border border-white/8 bg-white/[0.04] px-2.5 py-1.5 text-sm font-semibold transition-colors hover:bg-white/[0.08]"
               >
                 <Avatar name={user.displayName} avatarUrl={user.avatarUrl} size="sm" />
                 Dashboard
@@ -53,7 +55,7 @@ export function PublicHeader({
                 <Link href="/login">Sign in</Link>
               </Button>
               <Button asChild size="sm">
-                <Link href="/register">Start climbing — it&apos;s free</Link>
+                <Link href="/register">Create your identity</Link>
               </Button>
             </>
           )}
@@ -98,7 +100,7 @@ export function PublicHeader({
                 </Button>
                 <Button asChild>
                   <Link href="/register" onClick={() => setOpen(false)}>
-                    Start climbing — it&apos;s free
+                    Create your identity
                   </Link>
                 </Button>
               </>
@@ -112,15 +114,16 @@ export function PublicHeader({
 
 export function PublicFooter() {
   return (
-    <footer className="border-t border-border bg-background-soft">
-      <div className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-10 sm:px-6 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
+    <footer className="relative border-t border-white/8 bg-background-soft/80">
+      <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-px bg-[linear-gradient(90deg,transparent,rgba(139,92,246,0.4),transparent)]" />
+      <div className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-12 sm:px-6 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
         <div>
           <Logo href="/" size="sm" />
           <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted">
-            Turn real-world accomplishments into verified XP, levels and a living achievement portfolio.
+            Build your identity. Prove your achievements. Level up in real life. Your avatar evolves with what you actually accomplish.
           </p>
-          <p className="mt-3 text-xs leading-relaxed text-faint">
-            XP is only awarded after human review. AI pre-assessment supports reviewers and never approves submissions.
+          <p className="mt-3 max-w-xs text-xs leading-relaxed text-faint">
+            XP is only awarded after human review. AI pre-assessment supports reviewers and never approves submissions. Cosmetics are earned, never sold.
           </p>
         </div>
         <FooterCol
@@ -128,14 +131,14 @@ export function PublicFooter() {
           links={[
             { href: "/leaderboard", label: "Global leaderboard" },
             { href: "/leaderboard/category", label: "Category leaderboard" },
-            { href: "/people", label: "Famous people" },
+            { href: "/people", label: "Benchmark profiles" },
             { href: "/discover", label: "Discover people" },
           ]}
         />
         <FooterCol
           title="Members"
           links={[
-            { href: "/register", label: "Create account" },
+            { href: "/register", label: "Create your identity" },
             { href: "/login", label: "Sign in" },
             { href: "/missions", label: "Daily missions" },
             { href: "/skills", label: "Skill tree" },
@@ -146,12 +149,13 @@ export function PublicFooter() {
           links={[
             { href: "/#how-it-works", label: "How verification works" },
             { href: "/#xp-engine", label: "XP engine" },
-            { href: "/people", label: "Public figure disclaimers" },
+            { href: "/#avatars", label: "Avatar unlocks" },
+            { href: "/people", label: "Benchmark disclaimers" },
           ]}
         />
       </div>
-      <div className="border-t border-border px-4 py-5 text-center text-xs text-faint">
-        © {new Date().getFullYear()} AVATAR. Built for people who document what they actually do.
+      <div className="border-t border-white/8 px-4 py-5 text-center text-xs text-faint">
+        © {new Date().getFullYear()} AVATAR. Your real-life achievements shape your digital identity.
       </div>
     </footer>
   );

@@ -1,0 +1,1506 @@
+{
+  "categories": [
+    {
+      "id": "education",
+      "name": "Education & Knowledge",
+      "description": "Degrees, certifications, courses and the disciplined pursuit of new knowledge.",
+      "icon": "graduation-cap",
+      "color": "#818cf8",
+      "sortOrder": 1
+    },
+    {
+      "id": "technology",
+      "name": "Skills & Technology",
+      "description": "Shipping software, mastering technical skills and building things that work.",
+      "icon": "cpu",
+      "color": "#a78bfa",
+      "sortOrder": 2
+    },
+    {
+      "id": "business",
+      "name": "Business & Entrepreneurship",
+      "description": "Launching ventures, earning customers and reaching revenue milestones.",
+      "icon": "rocket",
+      "color": "#fbbf24",
+      "sortOrder": 3
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness & Health",
+      "description": "Training milestones, races, challenges and a stronger body and mind.",
+      "icon": "dumbbell",
+      "color": "#34d399",
+      "sortOrder": 4
+    },
+    {
+      "id": "creativity",
+      "name": "Creativity",
+      "description": "Published work, design, music, art and original creations shared with the world.",
+      "icon": "palette",
+      "color": "#f472b6",
+      "sortOrder": 5
+    },
+    {
+      "id": "social-impact",
+      "name": "Social Impact",
+      "description": "Community initiatives, volunteering, fundraising and advocacy that moves others forward.",
+      "icon": "heart-handshake",
+      "color": "#2dd4bf",
+      "sortOrder": 6
+    },
+    {
+      "id": "career",
+      "name": "Career & Financial Progress",
+      "description": "Promotions, professional recognition and meaningful financial milestones.",
+      "icon": "briefcase",
+      "color": "#60a5fa",
+      "sortOrder": 7
+    },
+    {
+      "id": "leadership",
+      "name": "Leadership & Recognition",
+      "description": "Leading teams, mentoring, organizing and earning trust and recognition.",
+      "icon": "users",
+      "color": "#fb7185",
+      "sortOrder": 8
+    }
+  ],
+  "achievementTypes": [
+    {
+      "id": "edu-professional-certification",
+      "categoryId": "education",
+      "name": "Professional certification",
+      "description": "A recognised professional certification earned through examination or assessed coursework.",
+      "baseXp": 250,
+      "sortOrder": 1
+    },
+    {
+      "id": "edu-degree-completion",
+      "categoryId": "education",
+      "name": "Degree completion",
+      "description": "Completion of an accredited degree programme.",
+      "baseXp": 1000,
+      "sortOrder": 2
+    },
+    {
+      "id": "edu-language-proficiency",
+      "categoryId": "education",
+      "name": "Language proficiency",
+      "description": "Demonstrated proficiency in a new language through a recognised assessment or sustained practice milestone.",
+      "baseXp": 150,
+      "sortOrder": 3
+    },
+    {
+      "id": "edu-course-completion",
+      "categoryId": "education",
+      "name": "Course completion",
+      "description": "Completed a structured course with evidence of participation and outcome.",
+      "baseXp": 100,
+      "sortOrder": 4
+    },
+    {
+      "id": "edu-academic-honor",
+      "categoryId": "education",
+      "name": "Academic honour or award",
+      "description": "Scholarship, honours list, prize or other academic distinction.",
+      "baseXp": 300,
+      "sortOrder": 5
+    },
+    {
+      "id": "tech-technical-course",
+      "categoryId": "technology",
+      "name": "Complete a technical course",
+      "description": "Finished a technical course with a project, assessment or certificate.",
+      "baseXp": 100,
+      "sortOrder": 1
+    },
+    {
+      "id": "tech-functional-application",
+      "categoryId": "technology",
+      "name": "Build a functional application",
+      "description": "Designed, built and shipped a working application that real people can use.",
+      "baseXp": 300,
+      "sortOrder": 2
+    },
+    {
+      "id": "tech-advanced-skill",
+      "categoryId": "technology",
+      "name": "Develop an advanced technical skill",
+      "description": "Sustained mastery of an advanced technical skill, demonstrated through real work.",
+      "baseXp": 500,
+      "sortOrder": 3
+    },
+    {
+      "id": "tech-open-source",
+      "categoryId": "technology",
+      "name": "Open-source contribution",
+      "description": "A merged or published contribution to an open-source project.",
+      "baseXp": 200,
+      "sortOrder": 4
+    },
+    {
+      "id": "tech-hackathon-award",
+      "categoryId": "technology",
+      "name": "Hackathon or competition award",
+      "description": "Placed or won at a hackathon or technical competition.",
+      "baseXp": 250,
+      "sortOrder": 5
+    },
+    {
+      "id": "biz-launch-business",
+      "categoryId": "business",
+      "name": "Launch a business",
+      "description": "Took a business from idea to live operation.",
+      "baseXp": 500,
+      "sortOrder": 1
+    },
+    {
+      "id": "biz-first-customer",
+      "categoryId": "business",
+      "name": "First paying customer",
+      "description": "Earned the first paying customer for a product or service.",
+      "baseXp": 150,
+      "sortOrder": 2
+    },
+    {
+      "id": "biz-revenue-milestone",
+      "categoryId": "business",
+      "name": "Verified revenue milestone",
+      "description": "Reached a meaningful revenue milestone, supported by documentation.",
+      "baseXp": 300,
+      "sortOrder": 3
+    },
+    {
+      "id": "biz-funding",
+      "categoryId": "business",
+      "name": "Funding or grant secured",
+      "description": "Secured investment, a grant or non-dilutive funding for a venture or project.",
+      "baseXp": 750,
+      "sortOrder": 4
+    },
+    {
+      "id": "biz-partnership",
+      "categoryId": "business",
+      "name": "Strategic partnership signed",
+      "description": "Signed a meaningful distribution, supplier or channel partnership.",
+      "baseXp": 200,
+      "sortOrder": 5
+    },
+    {
+      "id": "fit-fitness-challenge",
+      "categoryId": "fitness",
+      "name": "Complete a fitness challenge",
+      "description": "Finished a structured fitness challenge or programme.",
+      "baseXp": 100,
+      "sortOrder": 1
+    },
+    {
+      "id": "fit-5k-event",
+      "categoryId": "fitness",
+      "name": "Complete a 5K event",
+      "description": "Finished an organised 5K run or walk.",
+      "baseXp": 150,
+      "sortOrder": 2
+    },
+    {
+      "id": "fit-training-milestone",
+      "categoryId": "fitness",
+      "name": "Verified training milestone",
+      "description": "Reached a significant verified strength, endurance or consistency milestone.",
+      "baseXp": 300,
+      "sortOrder": 3
+    },
+    {
+      "id": "fit-competition-podium",
+      "categoryId": "fitness",
+      "name": "Competition podium or finish",
+      "description": "Finished or placed in an organised sporting competition.",
+      "baseXp": 400,
+      "sortOrder": 4
+    },
+    {
+      "id": "fit-health-transformation",
+      "categoryId": "fitness",
+      "name": "Sustained health transformation",
+      "description": "A documented, sustained improvement in health or fitness habits.",
+      "baseXp": 200,
+      "sortOrder": 5
+    },
+    {
+      "id": "cre-publish-work",
+      "categoryId": "creativity",
+      "name": "Publish a creative work",
+      "description": "Published a book, article, song, film, collection or other creative work.",
+      "baseXp": 150,
+      "sortOrder": 1
+    },
+    {
+      "id": "cre-portfolio-project",
+      "categoryId": "creativity",
+      "name": "Complete a portfolio project",
+      "description": "Finished a substantial original project for a public portfolio.",
+      "baseXp": 200,
+      "sortOrder": 2
+    },
+    {
+      "id": "cre-creative-award",
+      "categoryId": "creativity",
+      "name": "Win a creative award",
+      "description": "Won or placed in a recognised creative competition or award.",
+      "baseXp": 300,
+      "sortOrder": 3
+    },
+    {
+      "id": "cre-exhibition",
+      "categoryId": "creativity",
+      "name": "Exhibition or showcase",
+      "description": "Had work selected for an exhibition, screening, showcase or performance.",
+      "baseXp": 250,
+      "sortOrder": 4
+    },
+    {
+      "id": "cre-release-body-of-work",
+      "categoryId": "creativity",
+      "name": "Release a body of work",
+      "description": "Released a complete album, collection, series or major body of creative work.",
+      "baseXp": 350,
+      "sortOrder": 5
+    },
+    {
+      "id": "soc-volunteer-milestone",
+      "categoryId": "social-impact",
+      "name": "Volunteer milestone",
+      "description": "Completed a sustained volunteering commitment, e.g. 50+ documented hours.",
+      "baseXp": 150,
+      "sortOrder": 1
+    },
+    {
+      "id": "soc-community-initiative",
+      "categoryId": "social-impact",
+      "name": "Lead a community initiative",
+      "description": "Initiated and led a project that improved a community.",
+      "baseXp": 300,
+      "sortOrder": 2
+    },
+    {
+      "id": "soc-fundraiser",
+      "categoryId": "social-impact",
+      "name": "Raise funds for a cause",
+      "description": "Organised a fundraiser with a documented outcome.",
+      "baseXp": 250,
+      "sortOrder": 3
+    },
+    {
+      "id": "soc-launch-program",
+      "categoryId": "social-impact",
+      "name": "Launch a non-profit or programme",
+      "description": "Launched a non-profit, social enterprise or structured community programme.",
+      "baseXp": 500,
+      "sortOrder": 4
+    },
+    {
+      "id": "soc-advocacy-campaign",
+      "categoryId": "social-impact",
+      "name": "Run an advocacy campaign",
+      "description": "Ran a public awareness or advocacy campaign with measurable reach.",
+      "baseXp": 200,
+      "sortOrder": 5
+    },
+    {
+      "id": "car-job-promotion",
+      "categoryId": "career",
+      "name": "Job promotion",
+      "description": "Promoted to a new role with expanded responsibility.",
+      "baseXp": 300,
+      "sortOrder": 1
+    },
+    {
+      "id": "car-professional-award",
+      "categoryId": "career",
+      "name": "Professional award",
+      "description": "Recognised by an employer, industry body or peer group for outstanding work.",
+      "baseXp": 350,
+      "sortOrder": 2
+    },
+    {
+      "id": "car-career-milestone",
+      "categoryId": "career",
+      "name": "Career or financial milestone",
+      "description": "Reached a meaningful career or personal finance milestone.",
+      "baseXp": 200,
+      "sortOrder": 3
+    },
+    {
+      "id": "car-industry-certification",
+      "categoryId": "career",
+      "name": "Industry certification",
+      "description": "Earned a recognised industry or regulatory certification.",
+      "baseXp": 200,
+      "sortOrder": 4
+    },
+    {
+      "id": "car-speaking-engagement",
+      "categoryId": "career",
+      "name": "Speaking engagement",
+      "description": "Delivered a talk, workshop or presentation at an event or organisation.",
+      "baseXp": 150,
+      "sortOrder": 5
+    },
+    {
+      "id": "lead-team",
+      "categoryId": "leadership",
+      "name": "Lead a team",
+      "description": "Led a team through a defined project or period with clear outcomes.",
+      "baseXp": 300,
+      "sortOrder": 1
+    },
+    {
+      "id": "lead-mentor",
+      "categoryId": "leadership",
+      "name": "Mentor someone",
+      "description": "Mentored another person through a sustained development relationship.",
+      "baseXp": 150,
+      "sortOrder": 2
+    },
+    {
+      "id": "lead-major-event",
+      "categoryId": "leadership",
+      "name": "Organise a major event",
+      "description": "Planned and delivered an event with attendees, budget or partners.",
+      "baseXp": 250,
+      "sortOrder": 3
+    },
+    {
+      "id": "lead-board-role",
+      "categoryId": "leadership",
+      "name": "Board or committee role",
+      "description": "Served in a formal board, committee or governance role.",
+      "baseXp": 250,
+      "sortOrder": 4
+    },
+    {
+      "id": "lead-recognition",
+      "categoryId": "leadership",
+      "name": "Leadership recognition",
+      "description": "Received a leadership award or formal recognition for guiding others.",
+      "baseXp": 400,
+      "sortOrder": 5
+    }
+  ],
+  "skills": [
+    {
+      "id": "programming",
+      "name": "Programming",
+      "description": "Designing and shipping software that solves real problems.",
+      "color": "#a78bfa",
+      "branch": "craft",
+      "sortOrder": 1
+    },
+    {
+      "id": "data-analysis",
+      "name": "Data & Analytics",
+      "description": "Turning raw data into decisions, models and insight.",
+      "color": "#818cf8",
+      "branch": "craft",
+      "sortOrder": 2
+    },
+    {
+      "id": "design",
+      "name": "Design",
+      "description": "Crafting interfaces, identities and experiences with intent.",
+      "color": "#f472b6",
+      "branch": "craft",
+      "sortOrder": 3
+    },
+    {
+      "id": "business",
+      "name": "Business",
+      "description": "Finding customers, building offers and growing a venture.",
+      "color": "#fbbf24",
+      "branch": "venture",
+      "sortOrder": 4
+    },
+    {
+      "id": "finance",
+      "name": "Finance",
+      "description": "Planning, managing and growing financial resources.",
+      "color": "#34d399",
+      "branch": "venture",
+      "sortOrder": 5
+    },
+    {
+      "id": "marketing",
+      "name": "Marketing",
+      "description": "Earning attention and turning it into trust and growth.",
+      "color": "#fb923c",
+      "branch": "venture",
+      "sortOrder": 6
+    },
+    {
+      "id": "communication",
+      "name": "Communication",
+      "description": "Explaining ideas clearly and listening with intent.",
+      "color": "#38bdf8",
+      "branch": "people",
+      "sortOrder": 7
+    },
+    {
+      "id": "leadership",
+      "name": "Leadership",
+      "description": "Helping people do their best work together.",
+      "color": "#fb7185",
+      "branch": "people",
+      "sortOrder": 8
+    },
+    {
+      "id": "languages",
+      "name": "Languages",
+      "description": "Understanding and expressing yourself across cultures.",
+      "color": "#2dd4bf",
+      "branch": "people",
+      "sortOrder": 9
+    },
+    {
+      "id": "writing",
+      "name": "Writing",
+      "description": "Shaping ideas into words others want to read.",
+      "color": "#c4b5fd",
+      "branch": "expression",
+      "sortOrder": 10
+    },
+    {
+      "id": "creativity",
+      "name": "Creativity",
+      "description": "Making original things and connecting unrelated ideas.",
+      "color": "#e879f9",
+      "branch": "expression",
+      "sortOrder": 11
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "description": "Performing, composing and producing music.",
+      "color": "#fda4af",
+      "branch": "expression",
+      "sortOrder": 12
+    },
+    {
+      "id": "public-speaking",
+      "name": "Public Speaking",
+      "description": "Holding a room and moving it with your ideas.",
+      "color": "#fcd34d",
+      "branch": "expression",
+      "sortOrder": 13
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness",
+      "description": "Training consistently and building a resilient body.",
+      "color": "#6ee7b7",
+      "branch": "vitality",
+      "sortOrder": 14
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "description": "Learning deeply and turning study into demonstrable mastery.",
+      "color": "#60a5fa",
+      "branch": "people",
+      "sortOrder": 15
+    }
+  ],
+  "missions": [
+    {
+      "id": "9a1d0a10-0001-4d01-8001-000000000001",
+      "slug": "learn-something-new",
+      "title": "Learn something new",
+      "description": "Spend 20 focused minutes learning a concept outside your comfort zone, then note what clicked.",
+      "kind": "daily",
+      "category": "learning",
+      "xpReward": 10,
+      "requiresProof": false,
+      "proofHint": "",
+      "minLevel": 1,
+      "active": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "9a1d0a10-0001-4d01-8001-000000000002",
+      "slug": "complete-a-lesson",
+      "title": "Complete a lesson",
+      "description": "Finish one lesson in a course or skill track you are pursuing.",
+      "kind": "daily",
+      "category": "learning",
+      "xpReward": 15,
+      "requiresProof": true,
+      "proofHint": "Name the lesson and one takeaway you will apply.",
+      "minLevel": 1,
+      "active": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "9a1d0a10-0001-4d01-8001-000000000003",
+      "slug": "move-a-project-forward",
+      "title": "Move a project forward",
+      "description": "Make one concrete step on a personal project — a commit, a draft, a prototype or a plan.",
+      "kind": "daily",
+      "category": "project",
+      "xpReward": 20,
+      "requiresProof": true,
+      "proofHint": "Describe the concrete step you completed.",
+      "minLevel": 1,
+      "active": true,
+      "sortOrder": 3
+    },
+    {
+      "id": "9a1d0a10-0001-4d01-8001-000000000004",
+      "slug": "move-your-body",
+      "title": "Move your body",
+      "description": "Complete at least 20 minutes of intentional exercise — a run, a lift, a ride or a long walk.",
+      "kind": "daily",
+      "category": "fitness",
+      "xpReward": 15,
+      "requiresProof": false,
+      "proofHint": "",
+      "minLevel": 1,
+      "active": true,
+      "sortOrder": 4
+    },
+    {
+      "id": "9a1d0a10-0001-4d01-8001-000000000005",
+      "slug": "practice-deliberately",
+      "title": "Practice a skill deliberately",
+      "description": "Do a 15-minute deliberate practice session on one skill you are building.",
+      "kind": "daily",
+      "category": "project",
+      "xpReward": 15,
+      "requiresProof": true,
+      "proofHint": "Name the skill and what you practised.",
+      "minLevel": 1,
+      "active": true,
+      "sortOrder": 5
+    },
+    {
+      "id": "9a1d0a10-0001-4d01-8001-000000000006",
+      "slug": "advance-a-personal-goal",
+      "title": "Advance a personal goal",
+      "description": "Take one deliberate action toward a goal you have set for yourself this month.",
+      "kind": "daily",
+      "category": "goals",
+      "xpReward": 15,
+      "requiresProof": false,
+      "proofHint": "",
+      "minLevel": 1,
+      "active": true,
+      "sortOrder": 6
+    },
+    {
+      "id": "9a1d0a10-0001-4d01-8001-000000000007",
+      "slug": "read-ten-pages",
+      "title": "Read ten pages",
+      "description": "Read ten pages of a book or long-form article and capture one idea worth keeping.",
+      "kind": "daily",
+      "category": "learning",
+      "xpReward": 10,
+      "requiresProof": false,
+      "proofHint": "",
+      "minLevel": 1,
+      "active": true,
+      "sortOrder": 7
+    },
+    {
+      "id": "9a1d0a10-0001-4d01-8001-000000000008",
+      "slug": "encourage-someone",
+      "title": "Encourage someone",
+      "description": "Send a thoughtful note to someone who is working on something hard.",
+      "kind": "daily",
+      "category": "community",
+      "xpReward": 10,
+      "requiresProof": false,
+      "proofHint": "",
+      "minLevel": 1,
+      "active": true,
+      "sortOrder": 8
+    },
+    {
+      "id": "9a1d0a10-0001-4d01-8001-000000000009",
+      "slug": "plan-tomorrow",
+      "title": "Plan tomorrow",
+      "description": "Write down your top three priorities for tomorrow before you close the day.",
+      "kind": "daily",
+      "category": "goals",
+      "xpReward": 10,
+      "requiresProof": false,
+      "proofHint": "",
+      "minLevel": 1,
+      "active": true,
+      "sortOrder": 9
+    },
+    {
+      "id": "9a1d0a10-0001-4d01-8001-000000000010",
+      "slug": "ship-something-small",
+      "title": "Ship something small",
+      "description": "Finish and share a small piece of work this week — a post, a patch, a demo or a design.",
+      "kind": "weekly",
+      "category": "project",
+      "xpReward": 60,
+      "requiresProof": true,
+      "proofHint": "Add a short note and a link to what you shipped.",
+      "minLevel": 1,
+      "active": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "9a1d0a10-0001-4d01-8001-000000000011",
+      "slug": "train-three-times",
+      "title": "Train three times",
+      "description": "Complete three separate workouts or training sessions this week.",
+      "kind": "weekly",
+      "category": "fitness",
+      "xpReward": 50,
+      "requiresProof": true,
+      "proofHint": "Describe the three sessions (type and date).",
+      "minLevel": 1,
+      "active": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "9a1d0a10-0001-4d01-8001-000000000012",
+      "slug": "finish-a-module",
+      "title": "Finish a module",
+      "description": "Complete a full module or chapter of a structured learning resource this week.",
+      "kind": "weekly",
+      "category": "learning",
+      "xpReward": 55,
+      "requiresProof": true,
+      "proofHint": "Name the module and the main thing you learned.",
+      "minLevel": 1,
+      "active": true,
+      "sortOrder": 3
+    },
+    {
+      "id": "9a1d0a10-0001-4d01-8001-000000000013",
+      "slug": "contribute-to-community",
+      "title": "Contribute to your community",
+      "description": "Help someone else or contribute to a community effort this week.",
+      "kind": "weekly",
+      "category": "community",
+      "xpReward": 50,
+      "requiresProof": true,
+      "proofHint": "Describe what you contributed and for whom.",
+      "minLevel": 1,
+      "active": true,
+      "sortOrder": 4
+    }
+  ],
+  "publicFigures": [
+    {
+      "slug": "elon-musk",
+      "name": "Elon Musk",
+      "headline": "Founder of SpaceX and xAI; CEO of Tesla; owner of X",
+      "category": "Entrepreneur",
+      "countryCode": "US",
+      "avatarColor": "#3b82f6",
+      "isFeatured": true,
+      "bio": "Elon Musk is an entrepreneur and business magnate known for leading companies across electric vehicles, spaceflight, social media and artificial intelligence. This independent profile summarises publicly documented milestones and assigns an estimated platform score from curated assessment weights. It is not affiliated with, endorsed by, or verified by Mr. Musk.",
+      "skills": [
+        {
+          "name": "Business",
+          "level": 20
+        },
+        {
+          "name": "Leadership",
+          "level": 19
+        },
+        {
+          "name": "Creativity",
+          "level": 18
+        },
+        {
+          "name": "Finance",
+          "level": 17
+        },
+        {
+          "name": "Programming",
+          "level": 13
+        }
+      ],
+      "milestones": [
+        {
+          "title": "Co-founded Zip2",
+          "description": "Co-founded web software company Zip2, which was sold to Compaq in 1999.",
+          "periodLabel": "1996",
+          "categoryId": "business",
+          "estimatedXp": 300
+        },
+        {
+          "title": "Co-founded X.com, which became PayPal",
+          "description": "Founded the online payments company X.com, which merged with Confinity to become PayPal.",
+          "periodLabel": "1999",
+          "categoryId": "business",
+          "estimatedXp": 500
+        },
+        {
+          "title": "Founded SpaceX",
+          "description": "Founded Space Exploration Technologies Corp. to reduce space transportation costs and enable Mars colonisation.",
+          "periodLabel": "2002",
+          "categoryId": "business",
+          "estimatedXp": 1000
+        },
+        {
+          "title": "Led Tesla as CEO through Model S and Model 3",
+          "description": "As CEO of Tesla, oversaw the launch of the Model S sedan and the mass-market Model 3.",
+          "periodLabel": "2008–2017",
+          "categoryId": "business",
+          "estimatedXp": 900
+        },
+        {
+          "title": "Falcon 9 orbital-class booster landing and reuse",
+          "description": "SpaceX achieved the first landing of an orbital-class rocket booster and went on to reuse boosters routinely.",
+          "periodLabel": "2015",
+          "categoryId": "technology",
+          "estimatedXp": 800
+        },
+        {
+          "title": "Acquired Twitter and launched X",
+          "description": "Led the acquisition of Twitter and its subsequent rebranding as X.",
+          "periodLabel": "2022–2023",
+          "categoryId": "business",
+          "estimatedXp": 500
+        },
+        {
+          "title": "Founded xAI",
+          "description": "Founded artificial intelligence company xAI, developer of the Grok model family.",
+          "periodLabel": "2023",
+          "categoryId": "business",
+          "estimatedXp": 450
+        }
+      ],
+      "sources": [
+        {
+          "title": "Elon Musk",
+          "url": "https://en.wikipedia.org/wiki/Elon_Musk",
+          "publisher": "Wikipedia",
+          "publishedLabel": "Reference entry"
+        },
+        {
+          "title": "Elon Musk",
+          "url": "https://www.britannica.com/biography/Elon-Musk",
+          "publisher": "Encyclopaedia Britannica",
+          "publishedLabel": "Biography"
+        },
+        {
+          "title": "SpaceX",
+          "url": "https://www.spacex.com/",
+          "publisher": "SpaceX",
+          "publishedLabel": "Official site"
+        }
+      ]
+    },
+    {
+      "slug": "cristiano-ronaldo",
+      "name": "Cristiano Ronaldo",
+      "headline": "Five-time Ballon d'Or winner and men's international top scorer",
+      "category": "Athlete",
+      "countryCode": "PT",
+      "avatarColor": "#16a34a",
+      "isFeatured": true,
+      "bio": "Cristiano Ronaldo is a Portuguese professional footballer widely regarded as one of the greatest players of all time. This independent profile collects publicly documented career milestones and an estimated platform score. It is not affiliated with, endorsed by, or verified by Mr. Ronaldo.",
+      "skills": [
+        {
+          "name": "Fitness",
+          "level": 20
+        },
+        {
+          "name": "Creativity",
+          "level": 17
+        },
+        {
+          "name": "Leadership",
+          "level": 16
+        },
+        {
+          "name": "Communication",
+          "level": 14
+        }
+      ],
+      "milestones": [
+        {
+          "title": "Turned professional with Sporting CP",
+          "description": "Progressed through Sporting CP's academy to make his first-team debut as a teenager.",
+          "periodLabel": "2002",
+          "categoryId": "fitness",
+          "estimatedXp": 200
+        },
+        {
+          "title": "Won first Premier League title with Manchester United",
+          "description": "Part of Manchester United's 2006–07 Premier League winning squad.",
+          "periodLabel": "2007",
+          "categoryId": "fitness",
+          "estimatedXp": 300
+        },
+        {
+          "title": "First Ballon d'Or",
+          "description": "Won the 2008 Ballon d'Or after a standout season with Manchester United.",
+          "periodLabel": "2008",
+          "categoryId": "fitness",
+          "estimatedXp": 400
+        },
+        {
+          "title": "Became Real Madrid's all-time leading scorer",
+          "description": "Surpassed Raúl's record to become Real Madrid's highest goalscorer.",
+          "periodLabel": "2015",
+          "categoryId": "fitness",
+          "estimatedXp": 900
+        },
+        {
+          "title": "Won UEFA Euro 2016 with Portugal",
+          "description": "Captained Portugal to their first major international trophy.",
+          "periodLabel": "2016",
+          "categoryId": "leadership",
+          "estimatedXp": 700
+        },
+        {
+          "title": "Fifth UEFA Champions League title",
+          "description": "Won a fifth Champions League title, a record for an outfield player in the modern era.",
+          "periodLabel": "2018",
+          "categoryId": "fitness",
+          "estimatedXp": 700
+        },
+        {
+          "title": "All-time leading scorer in men's international football",
+          "description": "Broke the men's record for international goals, surpassing Ali Daei.",
+          "periodLabel": "2021",
+          "categoryId": "fitness",
+          "estimatedXp": 800
+        }
+      ],
+      "sources": [
+        {
+          "title": "Cristiano Ronaldo",
+          "url": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo",
+          "publisher": "Wikipedia",
+          "publishedLabel": "Reference entry"
+        },
+        {
+          "title": "Cristiano Ronaldo",
+          "url": "https://www.britannica.com/biography/Cristiano-Ronaldo",
+          "publisher": "Encyclopaedia Britannica",
+          "publishedLabel": "Biography"
+        },
+        {
+          "title": "UEFA Champions League records",
+          "url": "https://www.uefa.com/uefachampionsleague/",
+          "publisher": "UEFA",
+          "publishedLabel": "Official site"
+        }
+      ]
+    },
+    {
+      "slug": "taylor-swift",
+      "name": "Taylor Swift",
+      "headline": "Record-breaking singer-songwriter and producer",
+      "category": "Musician",
+      "countryCode": "US",
+      "avatarColor": "#db2777",
+      "isFeatured": true,
+      "bio": "Taylor Swift is an American singer-songwriter known for narrative songwriting and a series of record-setting albums and tours. This independent profile collects publicly documented milestones and an estimated platform score. It is not affiliated with, endorsed by, or verified by Ms. Swift.",
+      "skills": [
+        {
+          "name": "Music",
+          "level": 20
+        },
+        {
+          "name": "Creativity",
+          "level": 20
+        },
+        {
+          "name": "Writing",
+          "level": 19
+        },
+        {
+          "name": "Business",
+          "level": 17
+        },
+        {
+          "name": "Public Speaking",
+          "level": 15
+        }
+      ],
+      "milestones": [
+        {
+          "title": "Released debut album",
+          "description": "Released her self-titled debut studio album as a teenager.",
+          "periodLabel": "2006",
+          "categoryId": "creativity",
+          "estimatedXp": 250
+        },
+        {
+          "title": "First Grammy for Album of the Year",
+          "description": "Won Album of the Year for Fearless, becoming one of the youngest artists to win the category.",
+          "periodLabel": "2010",
+          "categoryId": "creativity",
+          "estimatedXp": 500
+        },
+        {
+          "title": "First artist to occupy the entire Top 10 of the Hot 100",
+          "description": "Midnights claimed all ten spots of the Billboard Hot 100 in a single week.",
+          "periodLabel": "2022",
+          "categoryId": "creativity",
+          "estimatedXp": 500
+        },
+        {
+          "title": "Began re-recording her early albums as 'Taylor's Version'",
+          "description": "Released re-recorded albums to own her master recordings and reclaim her catalogue.",
+          "periodLabel": "2021–2023",
+          "categoryId": "business",
+          "estimatedXp": 450
+        },
+        {
+          "title": "The Eras Tour became the highest-grossing concert tour",
+          "description": "The Eras Tour set the record for the highest-grossing concert tour of all time.",
+          "periodLabel": "2023–2024",
+          "categoryId": "creativity",
+          "estimatedXp": 1000
+        },
+        {
+          "title": "Record fourth Grammy for Album of the Year",
+          "description": "Won Album of the Year for Midnights, becoming the first artist to win the category four times.",
+          "periodLabel": "2024",
+          "categoryId": "creativity",
+          "estimatedXp": 800
+        }
+      ],
+      "sources": [
+        {
+          "title": "Taylor Swift",
+          "url": "https://en.wikipedia.org/wiki/Taylor_Swift",
+          "publisher": "Wikipedia",
+          "publishedLabel": "Reference entry"
+        },
+        {
+          "title": "Taylor Swift",
+          "url": "https://www.britannica.com/biography/Taylor-Swift",
+          "publisher": "Encyclopaedia Britannica",
+          "publishedLabel": "Biography"
+        },
+        {
+          "title": "Recording Academy",
+          "url": "https://www.grammy.com/",
+          "publisher": "Grammy Awards",
+          "publishedLabel": "Official site"
+        }
+      ]
+    },
+    {
+      "slug": "mrbeast",
+      "name": "MrBeast (Jimmy Donaldson)",
+      "headline": "Creator behind the most-subscribed YouTube channel and founder of Feastables",
+      "category": "Creator",
+      "countryCode": "US",
+      "avatarColor": "#0ea5e9",
+      "isFeatured": true,
+      "bio": "Jimmy Donaldson, known as MrBeast, is a YouTube creator and entrepreneur whose challenge-driven videos and philanthropy projects reach hundreds of millions of viewers. This independent profile collects publicly documented milestones and an estimated platform score. It is not affiliated with, endorsed by, or verified by Mr. Donaldson.",
+      "skills": [
+        {
+          "name": "Creativity",
+          "level": 19
+        },
+        {
+          "name": "Marketing",
+          "level": 19
+        },
+        {
+          "name": "Business",
+          "level": 18
+        },
+        {
+          "name": "Communication",
+          "level": 17
+        }
+      ],
+      "milestones": [
+        {
+          "title": "Started publishing on YouTube",
+          "description": "Began uploading videos as a teenager and spent years studying retention and formats.",
+          "periodLabel": "2012",
+          "categoryId": "creativity",
+          "estimatedXp": 100
+        },
+        {
+          "title": "Co-founded TeamTrees",
+          "description": "Launched a fundraiser with Mark Rober that raised over $20 million to plant trees.",
+          "periodLabel": "2019",
+          "categoryId": "social-impact",
+          "estimatedXp": 600
+        },
+        {
+          "title": "Launched Beast Philanthropy",
+          "description": "Created a philanthropic channel and organisation directing revenue toward food banks, disaster relief and community projects.",
+          "periodLabel": "2020",
+          "categoryId": "social-impact",
+          "estimatedXp": 500
+        },
+        {
+          "title": "Launched Feastables",
+          "description": "Founded the consumer food brand Feastables.",
+          "periodLabel": "2022",
+          "categoryId": "business",
+          "estimatedXp": 400
+        },
+        {
+          "title": "Reached 100 million YouTube subscribers",
+          "description": "Became one of the fastest channels to pass 100 million subscribers.",
+          "periodLabel": "2022",
+          "categoryId": "creativity",
+          "estimatedXp": 500
+        },
+        {
+          "title": "Became the most-subscribed YouTube channel",
+          "description": "Surpassed T-Series to become the most-subscribed channel on YouTube.",
+          "periodLabel": "2024",
+          "categoryId": "creativity",
+          "estimatedXp": 700
+        }
+      ],
+      "sources": [
+        {
+          "title": "MrBeast",
+          "url": "https://en.wikipedia.org/wiki/MrBeast",
+          "publisher": "Wikipedia",
+          "publishedLabel": "Reference entry"
+        },
+        {
+          "title": "MrBeast",
+          "url": "https://www.youtube.com/@MrBeast",
+          "publisher": "YouTube",
+          "publishedLabel": "Official channel"
+        },
+        {
+          "title": "Beast Philanthropy",
+          "url": "https://www.beastphilanthropy.org/",
+          "publisher": "Beast Philanthropy",
+          "publishedLabel": "Official site"
+        }
+      ]
+    },
+    {
+      "slug": "serena-williams",
+      "name": "Serena Williams",
+      "headline": "23-time Grand Slam singles champion and four-time Olympic gold medallist",
+      "category": "Athlete",
+      "countryCode": "US",
+      "avatarColor": "#7c3aed",
+      "isFeatured": false,
+      "bio": "Serena Williams is a retired American tennis player who won 23 Grand Slam singles titles and four Olympic gold medals, and later founded an early-stage venture firm. This independent profile collects publicly documented milestones and an estimated platform score. It is not affiliated with, endorsed by, or verified by Ms. Williams.",
+      "skills": [
+        {
+          "name": "Fitness",
+          "level": 20
+        },
+        {
+          "name": "Leadership",
+          "level": 17
+        },
+        {
+          "name": "Creativity",
+          "level": 16
+        },
+        {
+          "name": "Business",
+          "level": 15
+        }
+      ],
+      "milestones": [
+        {
+          "title": "First Grand Slam singles title",
+          "description": "Won the US Open singles title as a teenager.",
+          "periodLabel": "1999",
+          "categoryId": "fitness",
+          "estimatedXp": 400
+        },
+        {
+          "title": "Completed the career Golden Slam",
+          "description": "Won Olympic singles gold in London to hold all four Grand Slam singles titles and Olympic gold.",
+          "periodLabel": "2012",
+          "categoryId": "fitness",
+          "estimatedXp": 600
+        },
+        {
+          "title": "Founded Serena Ventures",
+          "description": "Established an early-stage venture capital firm backing founders across technology and consumer sectors.",
+          "periodLabel": "2014",
+          "categoryId": "business",
+          "estimatedXp": 350
+        },
+        {
+          "title": "23rd Grand Slam singles title",
+          "description": "Won the Australian Open while pregnant to claim a 23rd major singles title.",
+          "periodLabel": "2017",
+          "categoryId": "fitness",
+          "estimatedXp": 700
+        },
+        {
+          "title": "Four Olympic gold medals",
+          "description": "Won Olympic gold in singles and doubles across three Games.",
+          "periodLabel": "2000–2012",
+          "categoryId": "fitness",
+          "estimatedXp": 500
+        }
+      ],
+      "sources": [
+        {
+          "title": "Serena Williams",
+          "url": "https://en.wikipedia.org/wiki/Serena_Williams",
+          "publisher": "Wikipedia",
+          "publishedLabel": "Reference entry"
+        },
+        {
+          "title": "Serena Williams",
+          "url": "https://www.britannica.com/biography/Serena-Williams",
+          "publisher": "Encyclopaedia Britannica",
+          "publishedLabel": "Biography"
+        },
+        {
+          "title": "Olympic records",
+          "url": "https://www.olympics.com/",
+          "publisher": "International Olympic Committee",
+          "publishedLabel": "Official site"
+        }
+      ]
+    },
+    {
+      "slug": "satya-nadella",
+      "name": "Satya Nadella",
+      "headline": "CEO of Microsoft, credited with leading its cloud and AI transformation",
+      "category": "Executive",
+      "countryCode": "US",
+      "avatarColor": "#2563eb",
+      "isFeatured": false,
+      "bio": "Satya Nadella is the chairman and CEO of Microsoft, having joined the company in 1992 and led its shift toward cloud computing and artificial intelligence. This independent profile collects publicly documented milestones and an estimated platform score. It is not affiliated with, endorsed by, or verified by Mr. Nadella.",
+      "skills": [
+        {
+          "name": "Leadership",
+          "level": 20
+        },
+        {
+          "name": "Business",
+          "level": 19
+        },
+        {
+          "name": "Communication",
+          "level": 17
+        },
+        {
+          "name": "Programming",
+          "level": 15
+        }
+      ],
+      "milestones": [
+        {
+          "title": "Joined Microsoft",
+          "description": "Joined Microsoft as an engineer and worked across several product divisions.",
+          "periodLabel": "1992",
+          "categoryId": "career",
+          "estimatedXp": 150
+        },
+        {
+          "title": "Helped lead Microsoft's cloud engineering",
+          "description": "Led engineering for the Server & Tools business and the early Microsoft cloud platform.",
+          "periodLabel": "2011–2013",
+          "categoryId": "technology",
+          "estimatedXp": 500
+        },
+        {
+          "title": "Appointed CEO of Microsoft",
+          "description": "Became only the third CEO in Microsoft's history.",
+          "periodLabel": "2014",
+          "categoryId": "leadership",
+          "estimatedXp": 600
+        },
+        {
+          "title": "Published 'Hit Refresh'",
+          "description": "Wrote a book on Microsoft's cultural transformation and the future of technology.",
+          "periodLabel": "2017",
+          "categoryId": "creativity",
+          "estimatedXp": 200
+        },
+        {
+          "title": "Microsoft became the world's most valuable public company",
+          "description": "Under his leadership Microsoft's cloud-first strategy propelled it to the top of global market capitalisation.",
+          "periodLabel": "2019–2024",
+          "categoryId": "business",
+          "estimatedXp": 800
+        }
+      ],
+      "sources": [
+        {
+          "title": "Satya Nadella",
+          "url": "https://en.wikipedia.org/wiki/Satya_Nadella",
+          "publisher": "Wikipedia",
+          "publishedLabel": "Reference entry"
+        },
+        {
+          "title": "Satya Nadella — Executive Biography",
+          "url": "https://news.microsoft.com/leadership/satya-nadella/",
+          "publisher": "Microsoft",
+          "publishedLabel": "Official biography"
+        },
+        {
+          "title": "Satya Nadella",
+          "url": "https://www.britannica.com/biography/Satya-Nadella",
+          "publisher": "Encyclopaedia Britannica",
+          "publishedLabel": "Biography"
+        }
+      ]
+    },
+    {
+      "slug": "oprah-winfrey",
+      "name": "Oprah Winfrey",
+      "headline": "Broadcast pioneer, producer, entrepreneur and philanthropist",
+      "category": "Media Leader",
+      "countryCode": "US",
+      "avatarColor": "#b45309",
+      "isFeatured": false,
+      "bio": "Oprah Winfrey is a television host, producer, actress and philanthropist who built a media company around her long-running talk show and later focused on education and philanthropy. This independent profile collects publicly documented milestones and an estimated platform score. It is not affiliated with, endorsed by, or verified by Ms. Winfrey.",
+      "skills": [
+        {
+          "name": "Communication",
+          "level": 20
+        },
+        {
+          "name": "Business",
+          "level": 19
+        },
+        {
+          "name": "Leadership",
+          "level": 18
+        },
+        {
+          "name": "Creativity",
+          "level": 16
+        }
+      ],
+      "milestones": [
+        {
+          "title": "Launched The Oprah Winfrey Show",
+          "description": "Began hosting the nationally syndicated talk show, which ran for 25 seasons.",
+          "periodLabel": "1986",
+          "categoryId": "career",
+          "estimatedXp": 300
+        },
+        {
+          "title": "Founded Harpo Productions",
+          "description": "Founded her own production company, taking control of the show's production.",
+          "periodLabel": "1986",
+          "categoryId": "business",
+          "estimatedXp": 400
+        },
+        {
+          "title": "Launched O, The Oprah Magazine",
+          "description": "Co-founded a monthly magazine that became one of the most widely read women's titles.",
+          "periodLabel": "2000",
+          "categoryId": "business",
+          "estimatedXp": 300
+        },
+        {
+          "title": "Documented as the first Black female billionaire",
+          "description": "Forbes reported her as the first African American woman to reach billionaire status.",
+          "periodLabel": "2003",
+          "categoryId": "business",
+          "estimatedXp": 600
+        },
+        {
+          "title": "Opened the Oprah Winfrey Leadership Academy for Girls",
+          "description": "Founded and funded a boarding school for girls in South Africa.",
+          "periodLabel": "2007",
+          "categoryId": "social-impact",
+          "estimatedXp": 700
+        },
+        {
+          "title": "Cecil B. DeMille Award",
+          "description": "Received the Golden Globes' lifetime achievement award for contributions to entertainment.",
+          "periodLabel": "2018",
+          "categoryId": "leadership",
+          "estimatedXp": 400
+        }
+      ],
+      "sources": [
+        {
+          "title": "Oprah Winfrey",
+          "url": "https://en.wikipedia.org/wiki/Oprah_Winfrey",
+          "publisher": "Wikipedia",
+          "publishedLabel": "Reference entry"
+        },
+        {
+          "title": "Oprah Winfrey",
+          "url": "https://www.britannica.com/biography/Oprah-Winfrey",
+          "publisher": "Encyclopaedia Britannica",
+          "publishedLabel": "Biography"
+        },
+        {
+          "title": "Oprah Winfrey Leadership Academy for Girls",
+          "url": "https://www.owlag.co.za/",
+          "publisher": "OWLAG",
+          "publishedLabel": "Official site"
+        }
+      ]
+    },
+    {
+      "slug": "linus-torvalds",
+      "name": "Linus Torvalds",
+      "headline": "Creator of the Linux kernel and Git",
+      "category": "Engineer",
+      "countryCode": "FI",
+      "avatarColor": "#4f46e5",
+      "isFeatured": false,
+      "bio": "Linus Torvalds is a software engineer who created the Linux kernel and the Git version-control system, two foundations of modern computing. This independent profile collects publicly documented milestones and an estimated platform score. It is not affiliated with, endorsed by, or verified by Mr. Torvalds.",
+      "skills": [
+        {
+          "name": "Programming",
+          "level": 20
+        },
+        {
+          "name": "Creativity",
+          "level": 18
+        },
+        {
+          "name": "Communication",
+          "level": 16
+        },
+        {
+          "name": "Leadership",
+          "level": 14
+        }
+      ],
+      "milestones": [
+        {
+          "title": "Released the first Linux kernel",
+          "description": "Announced and published the first version of the Linux kernel as a free operating-system kernel.",
+          "periodLabel": "1991",
+          "categoryId": "technology",
+          "estimatedXp": 700
+        },
+        {
+          "title": "Created Git",
+          "description": "Built the distributed version-control system in a matter of weeks to manage Linux kernel development.",
+          "periodLabel": "2005",
+          "categoryId": "technology",
+          "estimatedXp": 600
+        },
+        {
+          "title": "Millennium Technology Prize",
+          "description": "Received the Millennium Technology Prize for creating the Linux kernel.",
+          "periodLabel": "2012",
+          "categoryId": "career",
+          "estimatedXp": 400
+        },
+        {
+          "title": "Inducted into the Internet Hall of Fame",
+          "description": "Recognised by the Internet Society for contributions to the open internet.",
+          "periodLabel": "2012",
+          "categoryId": "leadership",
+          "estimatedXp": 350
+        }
+      ],
+      "sources": [
+        {
+          "title": "Linus Torvalds",
+          "url": "https://en.wikipedia.org/wiki/Linus_Torvalds",
+          "publisher": "Wikipedia",
+          "publishedLabel": "Reference entry"
+        },
+        {
+          "title": "Linus Torvalds",
+          "url": "https://www.britannica.com/biography/Linus-Torvalds",
+          "publisher": "Encyclopaedia Britannica",
+          "publishedLabel": "Biography"
+        },
+        {
+          "title": "The Linux Foundation",
+          "url": "https://www.linuxfoundation.org/",
+          "publisher": "The Linux Foundation",
+          "publishedLabel": "Official site"
+        }
+      ]
+    },
+    {
+      "slug": "chimamanda-ngozi-adichie",
+      "name": "Chimamanda Ngozi Adichie",
+      "headline": "Novelist and essayist translated into dozens of languages",
+      "category": "Author",
+      "countryCode": "NG",
+      "avatarColor": "#0d9488",
+      "isFeatured": false,
+      "bio": "Chimamanda Ngozi Adichie is a Nigerian writer whose novels, short stories and essays explore identity, gender and postcolonial history. This independent profile collects publicly documented milestones and an estimated platform score. It is not affiliated with, endorsed by, or verified by Ms. Adichie.",
+      "skills": [
+        {
+          "name": "Writing",
+          "level": 20
+        },
+        {
+          "name": "Creativity",
+          "level": 19
+        },
+        {
+          "name": "Communication",
+          "level": 18
+        },
+        {
+          "name": "Languages",
+          "level": 15
+        }
+      ],
+      "milestones": [
+        {
+          "title": "Published 'Purple Hibiscus'",
+          "description": "Published her debut novel, which won the Commonwealth Writers' Prize for Best First Book (Africa).",
+          "periodLabel": "2003",
+          "categoryId": "creativity",
+          "estimatedXp": 350
+        },
+        {
+          "title": "Published 'Half of a Yellow Sun'",
+          "description": "Published her second novel, which won the Orange Broadband Prize for Fiction.",
+          "periodLabel": "2006",
+          "categoryId": "creativity",
+          "estimatedXp": 500
+        },
+        {
+          "title": "Delivered 'We Should All Be Feminists'",
+          "description": "Her TEDxEuston talk was later published as a book and adapted for a global fashion campaign.",
+          "periodLabel": "2012",
+          "categoryId": "creativity",
+          "estimatedXp": 500
+        },
+        {
+          "title": "Elected to the American Academy of Arts and Letters",
+          "description": "Elected as a foreign honorary member of the academy.",
+          "periodLabel": "2017",
+          "categoryId": "career",
+          "estimatedXp": 400
+        }
+      ],
+      "sources": [
+        {
+          "title": "Chimamanda Ngozi Adichie",
+          "url": "https://en.wikipedia.org/wiki/Chimamanda_Ngozi_Adichie",
+          "publisher": "Wikipedia",
+          "publishedLabel": "Reference entry"
+        },
+        {
+          "title": "Chimamanda Ngozi Adichie",
+          "url": "https://www.britannica.com/biography/Chimamanda-Ngozi-Adichie",
+          "publisher": "Encyclopaedia Britannica",
+          "publishedLabel": "Biography"
+        },
+        {
+          "title": "Farafina / official author site",
+          "url": "https://www.chimamanda.com/",
+          "publisher": "Chimamanda Ngozi Adichie",
+          "publishedLabel": "Official site"
+        }
+      ]
+    }
+  ]
+}
